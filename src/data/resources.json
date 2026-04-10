@@ -1,0 +1,186 @@
+{
+  "courses": [
+    {
+      "id": "c1",
+      "title": "Machine Learning Specialisation",
+      "provider": "Coursera / DeepLearning.AI",
+      "instructor": "Andrew Ng",
+      "url": "https://www.coursera.org/specializations/machine-learning-introduction",
+      "type": "course",
+      "tags": ["ML", "Supervised Learning", "Neural Networks"],
+      "free": false,
+      "rating": 4.9,
+      "duration": "3 months"
+    },
+    {
+      "id": "c2",
+      "title": "Deep Learning Specialisation",
+      "provider": "Coursera / DeepLearning.AI",
+      "instructor": "Andrew Ng",
+      "url": "https://www.coursera.org/specializations/deep-learning",
+      "type": "course",
+      "tags": ["Deep Learning", "CNN", "RNN", "Transformers"],
+      "free": false,
+      "rating": 4.9,
+      "duration": "4 months"
+    },
+    {
+      "id": "c3",
+      "title": "CS50's Introduction to AI with Python",
+      "provider": "Harvard / edX",
+      "instructor": "Brian Yu",
+      "url": "https://www.edx.org/course/cs50s-introduction-to-artificial-intelligence-with-python",
+      "type": "course",
+      "tags": ["AI Basics", "Python", "Search Algorithms"],
+      "free": true,
+      "rating": 4.8,
+      "duration": "7 weeks"
+    },
+    {
+      "id": "c4",
+      "title": "Fast.ai — Practical Deep Learning for Coders",
+      "provider": "fast.ai",
+      "instructor": "Jeremy Howard",
+      "url": "https://course.fast.ai",
+      "type": "course",
+      "tags": ["Deep Learning", "PyTorch", "Computer Vision"],
+      "free": true,
+      "rating": 4.7,
+      "duration": "Self-paced"
+    },
+    {
+      "id": "c5",
+      "title": "LangChain & Vector Databases in Production",
+      "provider": "Activeloop",
+      "url": "https://learn.activeloop.ai/courses/langchain",
+      "type": "course",
+      "tags": ["LLMs", "LangChain", "RAG", "Vector DB"],
+      "free": true,
+      "rating": 4.6,
+      "duration": "6 weeks"
+    }
+  ],
+  "tools": [
+    {
+      "id": "t1",
+      "name": "Google Colab",
+      "description": "Free Jupyter notebooks with GPU access. Ideal for experimenting with ML models.",
+      "url": "https://colab.research.google.com",
+      "category": "Development",
+      "free": true
+    },
+    {
+      "id": "t2",
+      "name": "Hugging Face",
+      "description": "The GitHub of AI — models, datasets, Spaces for demos.",
+      "url": "https://huggingface.co",
+      "category": "Model Hub",
+      "free": true
+    },
+    {
+      "id": "t3",
+      "name": "Weights & Biases",
+      "description": "MLOps: experiment tracking, model versioning, and monitoring.",
+      "url": "https://wandb.ai",
+      "category": "MLOps",
+      "free": false
+    },
+    {
+      "id": "t4",
+      "name": "Label Studio",
+      "description": "Open-source data labelling tool supporting images, text, audio.",
+      "url": "https://labelstud.io",
+      "category": "Data",
+      "free": true
+    },
+    {
+      "id": "t5",
+      "name": "NVIDIA NIM",
+      "description": "Deploy optimised AI models anywhere with NVIDIA NIM microservices.",
+      "url": "https://build.nvidia.com/nim",
+      "category": "Deployment",
+      "free": false
+    }
+  ],
+  "papers": [
+    {
+      "id": "p1",
+      "title": "Attention Is All You Need",
+      "authors": ["Vaswani et al."],
+      "year": 2017,
+      "url": "https://arxiv.org/abs/1706.03762",
+      "abstract": "Introduces the Transformer architecture that underpins virtually all modern LLMs.",
+      "tags": ["Transformers", "NLP", "Attention"]
+    },
+    {
+      "id": "p2",
+      "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition",
+      "authors": ["Dosovitskiy et al."],
+      "year": 2020,
+      "url": "https://arxiv.org/abs/2010.11929",
+      "abstract": "Vision Transformers (ViT) demonstrate that pure transformer architectures can compete with CNNs.",
+      "tags": ["Vision Transformer", "Computer Vision"]
+    },
+    {
+      "id": "p3",
+      "title": "AlphaFold: A Solution to a 50-year-old Grand Challenge in Biology",
+      "authors": ["Jumper et al., DeepMind"],
+      "year": 2021,
+      "url": "https://www.nature.com/articles/s41586-021-03819-2",
+      "abstract": "AI predicts protein 3D structure from amino acid sequence with near-experimental accuracy.",
+      "tags": ["Protein Folding", "Biology", "Deep Learning"]
+    }
+  ],
+  "videos": [
+    {
+      "id": "v1",
+      "title": "3Blue1Brown — Neural Networks Series",
+      "channel": "3Blue1Brown",
+      "youtubeId": "aircAruvnKk",
+      "description": "The most visually stunning explanation of neural networks available.",
+      "tags": ["Neural Networks", "Fundamentals"]
+    },
+    {
+      "id": "v2",
+      "title": "Andrej Karpathy — Zero to Hero: Building GPT from scratch",
+      "channel": "Andrej Karpathy",
+      "youtubeId": "kCc8FmEb1nY",
+      "description": "Build a GPT language model from scratch — legendary lecture.",
+      "tags": ["LLMs", "GPT", "PyTorch"]
+    },
+    {
+      "id": "v3",
+      "title": "Yannic Kilcher — Paper Reviews",
+      "channel": "Yannic Kilcher",
+      "youtubeId": "I4xHfVzxqSE",
+      "description": "Deep dives into cutting-edge AI research papers.",
+      "tags": ["Research", "Paper Reviews"]
+    }
+  ],
+  "communities": [
+    {
+      "id": "com1",
+      "name": "r/MachineLearning",
+      "platform": "Reddit",
+      "url": "https://reddit.com/r/MachineLearning",
+      "members": "2.8M",
+      "description": "The global ML community discussion forum."
+    },
+    {
+      "id": "com2",
+      "name": "Hugging Face Discord",
+      "platform": "Discord",
+      "url": "https://discord.gg/huggingface",
+      "members": "140K",
+      "description": "Active community for LLM and diffusion model enthusiasts."
+    },
+    {
+      "id": "com3",
+      "name": "CITAACC LinkedIn Group",
+      "platform": "LinkedIn",
+      "url": "https://www.linkedin.com/groups/citaacc",
+      "members": "3.2K",
+      "description": "Official CIT Chennai Chapter alumni professional network."
+    }
+  ]
+}

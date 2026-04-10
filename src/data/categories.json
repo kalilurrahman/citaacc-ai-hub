@@ -1,0 +1,14 @@
+[
+  { "id": "cse",      "name": "Computer Science",     "color": "#5568f5", "bgLight": "#eef2ff", "bgDark": "rgba(85,104,245,0.15)", "icon": "Cpu",          "count": 1 },
+  { "id": "ece",      "name": "Electronics (ECE)",    "color": "#14b8a6", "bgLight": "#f0fdfa", "bgDark": "rgba(20,184,166,0.15)", "icon": "Radio",        "count": 1 },
+  { "id": "eee",      "name": "Electrical (EEE)",     "color": "#f59e0b", "bgLight": "#fffbeb", "bgDark": "rgba(245,158,11,0.15)", "icon": "Zap",          "count": 1 },
+  { "id": "mech",     "name": "Mechanical",           "color": "#ef4444", "bgLight": "#fef2f2", "bgDark": "rgba(239,68,68,0.15)",  "icon": "Settings",     "count": 1 },
+  { "id": "civil",    "name": "Civil",                "color": "#8b5cf6", "bgLight": "#f5f3ff", "bgDark": "rgba(139,92,246,0.15)", "icon": "Building2",    "count": 1 },
+  { "id": "chemical", "name": "Chemical",             "color": "#06b6d4", "bgLight": "#ecfeff", "bgDark": "rgba(6,182,212,0.15)",  "icon": "FlaskConical", "count": 1 },
+  { "id": "it",       "name": "Information Tech",     "color": "#10b981", "bgLight": "#ecfdf5", "bgDark": "rgba(16,185,129,0.15)", "icon": "Globe",        "count": 0 },
+  { "id": "biotech",  "name": "Biotechnology",        "color": "#f97316", "bgLight": "#fff7ed", "bgDark": "rgba(249,115,22,0.15)", "icon": "Dna",          "count": 0 },
+  { "id": "auto",     "name": "Automobile",           "color": "#64748b", "bgLight": "#f8fafc", "bgDark": "rgba(100,116,139,0.15)","icon": "Car",          "count": 0 },
+  { "id": "textile",  "name": "Textile Technology",   "color": "#ec4899", "bgLight": "#fdf2f8", "bgDark": "rgba(236,72,153,0.15)", "icon": "Layers",       "count": 0 },
+  { "id": "mba",      "name": "Management (MBA)",     "color": "#0ea5e9", "bgLight": "#f0f9ff", "bgDark": "rgba(14,165,233,0.15)", "icon": "TrendingUp",   "count": 0 },
+  { "id": "mca",      "name": "Computer Apps (MCA)",  "color": "#a855f7", "bgLight": "#faf5ff", "bgDark": "rgba(168,85,247,0.15)", "icon": "Code2",        "count": 0 }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "a1",
+    "name": "Dr. P.V. Ramakrishna",
+    "batch": "1975",
+    "dept": "Civil Engineering",
+    "role": "Founder Chairman, Ramakrishna Constructions",
+    "bio": "A pioneer of prefab construction in Tamil Nadu. Founded CITAACC Chennai Chapter in 2001.",
+    "avatar": "https://images.unsplash.com/photo-1566492031773-4f4e44671857?w=80&h=80&fit=crop&crop=faces",
+    "linkedin": "#"
+  },
+  {
+    "id": "a2",
+    "name": "Meenakshi Sundaram",
+    "batch": "1982",
+    "dept": "Mechanical Engineering",
+    "role": "VP Engineering, Toyota India",
+    "bio": "Decades of automotive excellence. Championed lean manufacturing adoption across Toyota's Indian operations.",
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=faces",
+    "linkedin": "#"
+  },
+  {
+    "id": "a3",
+    "name": "Dr. Shanthi Priya",
+    "batch": "1990",
+    "dept": "Computer Science",
+    "role": "CTO, Zoho Corporation",
+    "bio": "20-year veteran at Zoho. Led the AI integration initiative across Zoho's product suite.",
+    "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=80&h=80&fit=crop&crop=faces",
+    "linkedin": "#"
+  },
+  {
+    "id": "a4",
+    "name": "Krishnaswamy Rajan",
+    "batch": "1995",
+    "dept": "Electronics & Communication",
+    "role": "Senior Director, Qualcomm Silicon Valley",
+    "bio": "Holds 14 US patents in semiconductor design. Alumni Excellence Award recipient 2019.",
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&fit=crop&crop=faces",
+    "linkedin": "#"
+  },
+  {
+    "id": "a5",
+    "name": "Ananya Krishnan",
+    "batch": "2010",
+    "dept": "Information Technology",
+    "role": "Co-founder & CEO, HealthAI.in",
+    "bio": "Forbes 30 Under 30 Asia. Building AI diagnostics for rural healthcare in India.",
+    "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=80&h=80&fit=crop&crop=faces",
+    "linkedin": "#"
+  },
+  {
+    "id": "a6",
+    "name": "Vijay Narayanan",
+    "batch": "2005",
+    "dept": "Chemical Engineering",
+    "role": "Research Scientist, Dow Chemical USA",
+    "bio": "Expert in computational chemistry and polymer science. Published 31 peer-reviewed papers.",
+    "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&h=80&fit=crop&crop=faces",
+    "linkedin": "#"
+  }
+]
